@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Updates & Insights | Raj Tuition Patna</title>
+<meta name="description" content="Tips for parents, study guides, tutor stories and platform news from Raj Tuition Patna." />
+<meta name="theme-color" content="#4f0505" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">R</span>
+      <span>Raj Tuition <br><small style="font-size:0.7em;font-weight:500;color:var(--ink-soft)">Patna</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#tutors">For Tutors</a>
+      <a href="updates.html">Updates</a>
+      <a href="index.html" onclick="openModal('contact-modal'); return false;">Contact</a>
+    </nav>
+    <button class="btn btn-primary topbar-cta" onclick="openModal('tutor-modal')">Join / Hire</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Updates &amp; Insights</h1>
+    <p>Tips for parents, study guides, tutor stories and platform news.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-row">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="parents">For Parents</button>
+      <button class="filter-btn" data-filter="tutors">For Tutors</button>
+      <button class="filter-btn" data-filter="tips">Study Tips</button>
+      <button class="filter-btn" data-filter="news">Announcements</button>
+    </div>
+
+    <div class="posts-grid">
+      <!-- Featured -->
+      <article class="post-card featured" data-cat="parents">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop" alt="Child studying" loading="lazy" /></div>
+        <div class="post-body">
+          <span class="cat">For Parents</span>
+          <h3>5 Signs Your Child Needs a Home Tutor</h3>
+          <p>Struggling grades aren't the only signal. Here are the subtle signs parents should watch for — and how to act early.</p>
+          <div class="meta">Jan 2026 · 5 min read</div>
+        </div>
+      </article>
+
+      <article class="post-card" data-cat="parents">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&q=80&auto=format&fit=crop" alt="Books" loading="lazy" /></div>
+        <div class="post-body"><span class="cat">For Parents</span><h3>How to Choose the Right Tutor: A Parent's Checklist</h3><p>A simple checklist to find a tutor who truly fits your child.</p><div class="meta">Jan 2026 · 4 min read</div></div>
+      </article>
+
+      <article class="post-card" data-cat="tips">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&q=80&auto=format&fit=crop" alt="Study" loading="lazy" /></div>
+        <div class="post-body"><span class="cat">Study Tips</span><h3>CBSE vs ICSE: What Parents Should Know Before Board Prep</h3><p>The key differences and how they affect your child's study plan.</p><div class="meta">Dec 2025 · 6 min read</div></div>
+      </article>
+
+      <article class="post-card" data-cat="tutors">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&q=80&auto=format&fit=crop" alt="Teacher" loading="lazy" /></div>
+        <div class="post-body"><span class="cat">For Tutors</span><h3>For Tutors: How to Set Your Hourly Rate in 2026</h3><p>A practical guide to pricing your tuition fairly and confidently.</p><div class="meta">Dec 2025 · 4 min read</div></div>
+      </article>
+
+      <article class="post-card" data-cat="news">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80&auto=format&fit=crop" alt="Students" loading="lazy" /></div>
+        <div class="post-body"><span class="cat">Announcements</span><h3>New: Free Demo Classes Now Available Everywhere</h3><p>Every parent can now try a tutor with zero commitment. Here's how.</p><div class="meta">Nov 2025 · 3 min read</div></div>
+      </article>
+
+      <article class="post-card" data-cat="tips">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600&q=80&auto=format&fit=crop" alt="Reading" loading="lazy" /></div>
+        <div class="post-body"><span class="cat">Study Tips</span><h3>How to Build a Study Routine That Actually Works</h3><p>Small daily habits that compound into exam results.</p><div class="meta">Nov 2025 · 5 min read</div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container" style="text-align:center">
+    <div class="sec-head"><h2>Get study tips on WhatsApp</h2><p>Join our parents' broadcast for weekly tips and tutor updates.</p></div>
+    <a class="btn btn-primary" href="https://wa.me/917301214552?text=Hi!%20I%27d%20like%20to%20receive%20study%20tips%20and%20updates%20from%20Raj%20Tuition%20Patna." target="_blank" rel="noopener">💬 Join on WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff"><span class="logo-mark">R</span><span>Raj Tuition Patna</span></div>
+        <p style="margin-top:12px;font-size:0.9rem">A better way to learn, right at home.</p>
+        <div class="socials"><a href="#" aria-label="Instagram">📸</a><a href="#" aria-label="Facebook">📘</a><a href="#" aria-label="YouTube">▶️</a><a href="#" aria-label="WhatsApp Group">💬</a></div>
+      </div>
+      <div><h4>Quick Links</h4><ul><li><a href="index.html#services">Services</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#tutors">For Tutors</a></li><li><a href="updates.html">Updates</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>📍 Patna, Bihar</li><li>✉️ <a href="mailto:hello@rajtuitionpatna.in">hello@rajtuitionpatna.in</a></li><li>💬 <a href="https://wa.me/917301214552">WhatsApp us</a></li></ul></div>
+      <div><h4>Get in touch</h4><p style="font-size:0.9rem;margin-bottom:12px">Have a question? Fill our quick contact form.</p><button class="btn btn-primary btn-block" onclick="openModal('contact-modal')">Contact via WhatsApp</button></div>
+    </div>
+    <div class="footer-bottom">© 2026 Raj Tuition Patna. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Reuse modals from index by importing same markup (or copy the modal block from index.html) -->
+<!-- For brevity, copy the modal-backdrop + 3 modal sheets block from index.html here -->
+<!-- 👉 Paste the same <div class="modal-backdrop" id="modal-backdrop"> ... </div> block from index.html -->
+
+<script src="script.js"></script>
+</body>
+</html>

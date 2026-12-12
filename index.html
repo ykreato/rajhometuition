@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Raj Home Tuition | Verified Home Tutors & Online Classes — BSEB, CBSE, ICSE</title>
+<meta name="description" content="Verified home tutors and online classes across Patna for BSEB, CBSE, and ICSE students from K to Class 12. Home tuition, 1-on-1 online, and small group batches." />
+<meta name="theme-color" content="#4f0505" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">
+    <img src="images/logo.png" alt="Website Logo">
+</span>
+      <span>Raj Home Tuition</span>
+    </a>
+    <nav class="nav">
+      <a href="#programs">Programs</a>
+      <a href="#estimator">Fee Estimator</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#tutors">For Tutors</a>
+      <a href="updates.html">Updates</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-primary btn-sm hide-mobile" onclick="openModal('parent-modal')">Book Free Demo</button>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu" aria-expanded="false" id="hamburger">☰</button>
+    </div>
+  </div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+</header>
+
+<!-- Mobile nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#programs" onclick="toggleMenu()">Programs</a>
+  <a href="#estimator" onclick="toggleMenu()">Fee Estimator</a>
+  <a href="#how-it-works" onclick="toggleMenu()">How It Works</a>
+  <a href="#tutors" onclick="toggleMenu()">For Tutors</a>
+  <a href="updates.html">Updates</a>
+  <button class="btn btn-primary btn-block" onclick="toggleMenu(); openModal('parent-modal')">Book Free Demo</button>
+</div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Patna · BSEB · CBSE · ICSE · K–12</p>
+        <h1>Better learning,<br><span class="accent">right at home.</span></h1>
+        <p class="hero-sub">Verified home &amp; online tutors across Patna. Free demo class within 24 hours.</p>
+        <div class="hero-ctas">
+          <button class="btn btn-primary" onclick="openModal('parent-modal')">
+            Book Free Demo <span class="arrow">→</span>
+          </button>
+          <button class="btn btn-outline" onclick="openModal('tutor-modal')">Join as Tutor</button>
+        </div>
+        <div class="trust-strip">
+          <span>ID-Verified</span><span class="dot">·</span>
+          <span>Free Demo</span><span class="dot">·</span>
+          <span>WhatsApp Match</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="images/teacherfrontshot.png"
+     alt="Tutor teaching a student at home in Patna"
+     loading="eager" />
+        <div class="hero-caption">1-on-1 Home Tuition · Online Classes · Micro-Batches</div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat"><div class="stat-num">500<span class="accent">+</span></div><div class="stat-label">Students Taught</div></div>
+      <div class="stat"><div class="stat-num">50<span class="accent">+</span></div><div class="stat-label">Verified Tutors</div></div>
+      <div class="stat"><div class="stat-num">4.8<span class="accent">/5</span></div><div class="stat-label">Parent Rating</div></div>
+      <div class="stat"><div class="stat-num">24<span class="accent"> hrs</span></div><div class="stat-label">Match Turnaround</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAMS ============ -->
+<section class="section" id="programs">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Programs</p>
+        <h2>Three ways to learn</h2>
+      </div>
+      <p class="section-sub">Home doorstep, private online, or 6–8 student batches.</p>
+    </div>
+
+    <div class="programs-grid">
+      <!-- Big card: Home Tuition -->
+      <article class="program-card program-big" onclick="openModal('parent-modal')">
+        <img src="images/teachersideshot.png"
+     alt="Tutor teaching a student at home in Patna"
+     loading="lazy" />
+        <div class="program-big-content">
+          <div class="program-meta">01 · Patna Doorstep · From ₹3,000/mo</div>
+          <h3>Home Tuition</h3>
+          <p>Personal 1-on-1 mentorship right at your study table.</p>
+          <span class="program-link">Book Demo ↗</span>
+        </div>
+      </article>
+
+      <!-- Right column -->
+      <div class="program-side">
+        <article class="program-card program-small" onclick="openModal('parent-modal')">
+          <div class="program-meta">02 · Live Private · From ₹2,500/mo</div>
+          <h3>1-on-1 Online</h3>
+          <p>Dedicated digital whiteboard sessions. Flexible timing.</p>
+          <div class="program-foot"><span>Anywhere in India</span><span class="program-link">Book Demo ↗</span></div>
+        </article>
+
+        <article class="program-card program-small program-split" onclick="openModal('parent-modal')">
+          <img src="images/teacherinclass.png"
+     alt="Tutor teaching a student at home in Patna"
+     loading="eager" />
+          <div>
+            <div class="program-meta">03 · From ₹1,800/mo</div>
+            <h3>Small Group</h3>
+            <p>6–8 students per board batch. Weekly tests.</p>
+            <span class="program-link">Join Batch ↗</span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Board + subject selection -->
+    <div class="board-block">
+      <div class="board-row">
+        <h3>Select board &amp; subjects</h3>
+        <div class="board-choices">
+          <div class="segmented">
+            <button class="seg active" data-board="CBSE">CBSE</button>
+            <button class="seg" data-board="BSEB">BSEB</button>
+            <button class="seg" data-board="ICSE">ICSE</button>
+          </div>
+          <div class="class-pills">
+            <button class="pill-btn" data-class="K-5">K-5</button>
+            <button class="pill-btn" data-class="6-8">6-8</button>
+            <button class="pill-btn active" data-class="9-10">9-10</button>
+            <button class="pill-btn" data-class="11-12">11-12</button>
+          </div>
+        </div>
+      </div>
+      <div class="subjects-box">
+        <div class="subject-pills" id="subjectPills">
+          <button class="subject-pill active" data-subject="Maths">✓ Maths</button>
+          <button class="subject-pill active" data-subject="Science">✓ Science</button>
+          <button class="subject-pill" data-subject="Physics">Physics</button>
+          <button class="subject-pill" data-subject="Chemistry">Chemistry</button>
+          <button class="subject-pill" data-subject="Biology">Biology</button>
+          <button class="subject-pill" data-subject="English">English</button>
+          <button class="subject-pill" data-subject="Hindi">Hindi</button>
+          <button class="subject-pill" data-subject="Social Science">Social Science</button>
+          <button class="subject-pill" data-subject="Computer Science">Computer Science</button>
+        </div>
+        <button class="btn btn-dark" onclick="openModal('parent-modal')">Match CBSE Tutor ↗</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEE ESTIMATOR ============ -->
+<section class="section section-cream" id="estimator">
+  <div class="container">
+    <div class="estimator-card">
+      <div class="estimator-left">
+        <p class="eyebrow">Fee Estimator</p>
+        <h2>Transparent monthly pricing</h2>
+
+        <div class="mode-tabs">
+          <button class="mode-tab active" data-mode="home">Home Tuition</button>
+          <button class="mode-tab" data-mode="online">1-on-1 Online</button>
+          <button class="mode-tab" data-mode="group">Small Group (6–8)</button>
+        </div>
+
+        <div class="estimator-row">
+          <div>
+            <label class="field-label">Class</label>
+            <div class="pill-grid">
+              <button class="pill-btn" data-est-class="K-5">K-5</button>
+              <button class="pill-btn" data-est-class="6-8">6-8</button>
+              <button class="pill-btn active" data-est-class="9-10">9-10</button>
+              <button class="pill-btn" data-est-class="11-12">11-12</button>
+            </div>
+          </div>
+          <div>
+            <label class="field-label">Days / Week</label>
+            <div class="pill-grid three">
+              <button class="pill-btn" data-days="3">3d</button>
+              <button class="pill-btn active" data-days="5">5d</button>
+              <button class="pill-btn" data-days="6">6d</button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label class="field-label" for="areaSelect">Patna Area</label>
+          <select id="areaSelect" class="select">
+            <option>Kankarbagh</option>
+            <option>Boring Road</option>
+            <option>Patliputra Colony</option>
+            <option>Rajendra Nagar</option>
+            <option>Bailey Road</option>
+            <option>Fraser Road</option>
+            <option>Danapur</option>
+            <option>Ashiana Nagar</option>
+            <option>Kadamkuan</option>
+            <option>Phulwari Sharif</option>
+            <option>Other Patna Locality</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="estimator-right">
+        <div class="est-label">Estimated Monthly Fee</div>
+        <div class="est-price" id="estPrice">₹3,750 – ₹4,750</div>
+        <div class="est-meta" id="estMeta">Home Tuition · Class 9-10 · 20 sessions/mo</div>
+        <ul class="est-features">
+          <li>✓ Free demo class included</li>
+          <li>✓ 2–3 tutors near <span id="estArea">Kankarbagh</span></li>
+          <li>✓ Zero registration fee</li>
+        </ul>
+        <button class="btn btn-cream btn-block" onclick="openModal('parent-modal')">Book Free Demo →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section" id="how-it-works">
+  <div class="container">
+    <p class="eyebrow">Process</p>
+    <h2>Simple. Fast. Verified.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Share Requirement</h3>
+        <p>Class, subjects &amp; Patna area in 30 seconds.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>WhatsApp Match</h3>
+        <p>2–3 verified tutor profiles within 24 hours.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Free Demo Class</h3>
+        <p>Meet the tutor, then decide. Zero commitment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOR TUTORS ============ -->
+<section class="section section-dark" id="tutors">
+  <div class="container tutors-grid">
+    <div>
+      <p class="eyebrow light">For Tutors</p>
+      <h2>Teach with Raj Home Tuition</h2>
+      <ul class="tutor-list">
+        <li>✓ Flexible hours — teach when you're available</li>
+        <li>✓ Fair, transparent pay — every month, on time</li>
+        <li>✓ Students matched near your home in Patna</li>
+        <li>✓ Zero joining fees — always</li>
+      </ul>
+      <button class="btn btn-cream" onclick="openModal('tutor-modal')">Join as a Tutor →</button>
+    </div>
+    <div>
+     <img src="images/teacherprofile.png"
+     alt="Tutor profile"
+     loading="eager" />
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="section">
+  <div class="container">
+    <div class="final-cta">
+      <h2>Ready to find the right tutor?</h2>
+      <div class="hero-ctas center">
+        <button class="btn btn-outline-light" onclick="openModal('tutor-modal')">Join as a Tutor</button>
+        <button class="btn btn-outline-light" onclick="openModal('parent-modal')">Hire a Tutor</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="logo light"><span class="logo-mark">
+    <img src="images/logo.png" alt="Website Logo">
+</span><span>Raj Home Tuition</span></div>
+      <p class="footer-tagline">A better way to learn, right at home. Verified home tutors and online classes across Patna, Bihar.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram" target="_blank" rel="noopener">📸</a>
+        <a href="#" aria-label="Facebook" target="_blank" rel="noopener">📘</a>
+        <a href="#" aria-label="YouTube" target="_blank" rel="noopener">▶️</a>
+        <a href="#" aria-label="WhatsApp Group" target="_blank" rel="noopener">💬</a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#estimator">Fee Estimator</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#tutors">For Tutors</a></li>
+        <li><a href="updates.html">Updates</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>📍 Patna, Bihar</li>
+        <li>✉️ <a href="mailto:hello@rajhometuition.in">hello@rajhometuition.in</a></li>
+        <li>💬 <a href="https://wa.me/917301214552" target="_blank" rel="noopener">WhatsApp us</a></li>
+        <li><a href="#" onclick="openModal('contact-modal'); return false;">Send a message →</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <p class="footer-tagline">Have a question? Fill our quick contact form.</p>
+      <button class="btn btn-primary btn-block" onclick="openModal('contact-modal')">Contact via WhatsApp</button>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Raj Home Tuition. All rights reserved.</div>
+</footer>
+
+<!-- ============ MOBILE STICKY BAR ============ -->
+<div class="mobile-bar">
+  <button class="btn btn-primary" onclick="openModal('tutor-modal')">Join as Tutor</button>
+  <button class="btn btn-outline" onclick="openModal('parent-modal')">Hire a Tutor</button>
+</div>
+
+<!-- ============ MODALS ============ -->
+<div class="modal-backdrop" id="modalBackdrop">
+
+  <!-- TUTOR FORM -->
+  <div class="modal-sheet" id="tutor-modal" style="display:none">
+    <div class="grabber"></div>
+    <div class="modal-head">
+      <div><h3>Join as a Tutor 🧑‍🏫</h3><p>Fill this 30-second form and we'll reach out on WhatsApp.</p></div>
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+    </div>
+    <form id="tutor-form" data-required-chips="subjects,classes">
+      <div class="field"><label>Full Name *</label><input name="name" type="text" required placeholder="Your name" /><div class="error">Please enter your name.</div></div>
+      <div class="field"><label>WhatsApp Number *</label><input name="phone" type="tel" inputmode="numeric" required placeholder="10-digit number" /><div class="error">Enter a valid 10-digit number.</div></div>
+      <div class="field"><label>Years of Experience *</label>
+        <select name="experience" required>
+          <option value="">Select</option>
+          <option>Fresher</option><option>1–2 years</option><option>3–5 years</option><option>5+ years</option>
+        </select><div class="error">Please select.</div>
+      </div>
+      <div class="field" data-chip-group="subjects">
+        <label>Subjects You Teach *</label>
+        <div class="chip-group">
+          <input type="checkbox" name="subjects" id="ts1" value="Maths"><label for="ts1">Maths</label>
+          <input type="checkbox" name="subjects" id="ts2" value="Science"><label for="ts2">Science</label>
+          <input type="checkbox" name="subjects" id="ts3" value="English"><label for="ts3">English</label>
+          <input type="checkbox" name="subjects" id="ts4" value="Hindi"><label for="ts4">Hindi</label>
+          <input type="checkbox" name="subjects" id="ts5" value="Physics"><label for="ts5">Physics</label>
+          <input type="checkbox" name="subjects" id="ts6" value="Chemistry"><label for="ts6">Chemistry</label>
+          <input type="checkbox" name="subjects" id="ts7" value="Biology"><label for="ts7">Biology</label>
+          <input type="checkbox" name="subjects" id="ts8" value="Social Science"><label for="ts8">Social Science</label>
+        </div>
+        <div class="error">Select at least one subject.</div>
+      </div>
+      <div class="field" data-chip-group="classes">
+        <label>Classes You Teach *</label>
+        <div class="chip-group">
+          <input type="checkbox" name="classes" id="tc1" value="K-5"><label for="tc1">K–5</label>
+          <input type="checkbox" name="classes" id="tc2" value="6-8"><label for="tc2">Class 6–8</label>
+          <input type="checkbox" name="classes" id="tc3" value="9-10"><label for="tc3">Class 9–10</label>
+          <input type="checkbox" name="classes" id="tc4" value="11-12"><label for="tc4">Class 11–12</label>
+        </div>
+        <div class="error">Select at least one class.</div>
+      </div>
+      <div class="field"><label>Area in Patna <small>(optional)</small></label><input name="area" type="text" placeholder="e.g., Kankarbagh" /></div>
+      <button type="submit" class="btn btn-whatsapp btn-block">💬 Send on WhatsApp →</button>
+      <p class="privacy-note">🔒 We never share your details. Reply usually within an hour.</p>
+    </form>
+  </div>
+
+  <!-- PARENT FORM -->
+  <div class="modal-sheet" id="parent-modal" style="display:none">
+    <div class="grabber"></div>
+    <div class="modal-head">
+      <div><h3>Find a Tutor 👨‍👩‍👧</h3><p>Tell us what you need — we'll send tutor options on WhatsApp.</p></div>
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+    </div>
+    <form id="parent-form" data-required-chips="subjects,classGrade">
+      <div class="field"><label>Your Name *</label><input name="name" type="text" required placeholder="Parent / student name" /><div class="error">Please enter your name.</div></div>
+      <div class="field"><label>WhatsApp Number *</label><input name="phone" type="tel" inputmode="numeric" required placeholder="10-digit number" /><div class="error">Enter a valid 10-digit number.</div></div>
+      <div class="field" data-chip-group="classGrade">
+        <label>Class / Grade *</label>
+        <div class="chip-group">
+          <input type="checkbox" name="classGrade" id="pc1" value="K-5"><label for="pc1">K–5</label>
+          <input type="checkbox" name="classGrade" id="pc2" value="6-8"><label for="pc2">Class 6–8</label>
+          <input type="checkbox" name="classGrade" id="pc3" value="9-10"><label for="pc3">Class 9–10</label>
+          <input type="checkbox" name="classGrade" id="pc4" value="11-12"><label for="pc4">Class 11–12</label>
+        </div>
+        <div class="error">Select the class.</div>
+      </div>
+      <div class="field" data-chip-group="subjects">
+        <label>Subjects Needed *</label>
+        <div class="chip-group">
+          <input type="checkbox" name="subjects" id="ps1" value="Maths"><label for="ps1">Maths</label>
+          <input type="checkbox" name="subjects" id="ps2" value="Science"><label for="ps2">Science</label>
+          <input type="checkbox" name="subjects" id="ps3" value="English"><label for="ps3">English</label>
+          <input type="checkbox" name="subjects" id="ps4" value="Hindi"><label for="ps4">Hindi</label>
+          <input type="checkbox" name="subjects" id="ps5" value="Physics"><label for="ps5">Physics</label>
+          <input type="checkbox" name="subjects" id="ps6" value="Chemistry"><label for="ps6">Chemistry</label>
+          <input type="checkbox" name="subjects" id="ps7" value="Biology"><label for="ps7">Biology</label>
+          <input type="checkbox" name="subjects" id="ps8" value="Social Science"><label for="ps8">Social Science</label>
+        </div>
+        <div class="error">Select at least one subject.</div>
+      </div>
+      <div class="field"><label>Budget (per month) *</label>
+        <select name="budget" required>
+          <option value="">Select</option>
+          <option>₹1,000–3,000</option><option>₹3,000–5,000</option><option>₹5,000–8,000</option><option>₹8,000+</option>
+        </select><div class="error">Please select a budget.</div>
+      </div>
+      <div class="field"><label>Preferred Area in Patna <small>(optional)</small></label><input name="area" type="text" placeholder="e.g., Boring Road" /></div>
+      <button type="submit" class="btn btn-whatsapp btn-block">💬 Send on WhatsApp →</button>
+      <p class="privacy-note">🔒 We never share your details. Reply usually within an hour.</p>
+    </form>
+  </div>
+
+  <!-- CONTACT FORM -->
+  <div class="modal-sheet" id="contact-modal" style="display:none">
+    <div class="grabber"></div>
+    <div class="modal-head">
+      <div><h3>Get in touch ✉️</h3><p>Any question? We'll reply on WhatsApp.</p></div>
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+    </div>
+    <form id="contact-form">
+      <div class="field"><label>Your Name *</label><input name="name" type="text" required placeholder="Your name" /><div class="error">Please enter your name.</div></div>
+      <div class="field"><label>WhatsApp Number *</label><input name="phone" type="tel" inputmode="numeric" required placeholder="10-digit number" /><div class="error">Enter a valid 10-digit number.</div></div>
+      <div class="field"><label>Message *</label><textarea name="message" required placeholder="How can we help?"></textarea><div class="error">Please enter a message.</div></div>
+      <button type="submit" class="btn btn-whatsapp btn-block">💬 Send on WhatsApp →</button>
+      <p class="privacy-note">🔒 We never share your details.</p>
+    </form>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
